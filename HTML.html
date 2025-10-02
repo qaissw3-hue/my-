@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Socials</title>
+
+  <!-- Font Awesome (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #0f172a 0%, #071129 100%);
+      color: #fff;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.03);
+      border-radius: 14px;
+      padding: 30px 40px;
+      width: min(95%, 760px);
+      box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      align-items: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      text-align: center;
+      text-shadow: 0 1px 0 rgba(0,0,0,0.6);
+    }
+
+    p.lead {
+      margin: 0;
+      opacity: 0.8;
+      text-align: center;
+    }
+
+    .socials {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .socials a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      text-decoration: none;
+      background: rgba(255,255,255,0.03);
+      transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease, color 0.18s ease;
+      box-shadow: 0 3px 12px rgba(2,6,23,0.5);
+    }
+
+    .socials a .icon {
+      font-size: 28px;
+      line-height: 1;
+      color: white;
+    }
+
+    /* hover brand colors */
+    .socials a:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 18px 40px rgba(2,6,23,0.6);
+    }
+    .socials a.instagram:hover   { background: linear-gradient(45deg,#f58529,#dd2a7b,#515bd4); }
+    .socials a.facebook:hover    { background: #1877f2; }
+    .socials a.discord:hover     { background: #5865F2; }
+    .socials a.telegram:hover    { background: #0088cc; }
+    .socials a.snapchat:hover    { background: #fffc00; }
+    .socials a.snapchat:hover .icon { color: black; }
+
+    /* TikTok colors */
+    .socials a.tiktok:hover {
+      background: linear-gradient(45deg,#ff0050,#000000,#00f2ea);
+    }
+
+    .label {
+      font-size: 12px;
+      margin-top: 6px;
+      opacity: 0.85;
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      .socials a { width: 56px; height: 56px; }
+      .socials a .icon { font-size: 24px; }
+      .card { padding: 20px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1><i class="fa-solid fa-link"></i> Oualid Qaisse</h1>
+    <p class="lead">My Social Profiles</p>
+
+    <div class="socials">
+      <a class="instagram" href="https://www.instagram.com/oulqaisse/" target="_blank">
+        <i class="fa-brands fa-instagram icon"></i>
+      </a>
+
+      <a class="facebook" href="https://www.facebook.com/share/1JnQ2xeRMP/?mibextid=wwXIfr" target="_blank">
+        <i class="fa-brands fa-facebook icon"></i>
+      </a>
+
+      <a class="discord" href="https://discord.com/users/989548345884291082" target="_blank">
+        <i class="fa-brands fa-discord icon"></i>
+      </a>
+
+      <a class="telegram" href="https://t.me/oulqaisse" target="_blank">
+        <i class="fa-brands fa-telegram icon"></i>
+      </a>
+
+      <a class="snapchat" href="https://snapchat.com/t/Bjlz9iGq" target="_blank">
+        <i class="fa-brands fa-snapchat icon"></i>
+      </a>
+
+      <!-- TikTok -->
+      <a class="tiktok" href="https://www.tiktok.com/@ouleeed_q?_t=ZS-90DzruXOYUr&_r=1" target="_blank">
+        <i class="fa-brands fa-tiktok icon"></i>
+      </a>
+
+    </div>
+
+    <div class="label">Welcome</div>
+  </div>
+
+</body>
+</html>
+
+
+
